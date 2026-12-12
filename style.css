@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px;
+}
+
+.figures {
+  margin: 20px;
+  width: 350px;
+}
+
+.bright {
+  color: hsl(240, 100%, 5%);
+  font-size: 40px;
+  font-weight: bold;
+  width: 350px;
+  margin: 20px;
+}
+
+.dive {
+  color: hsl(233, 8%, 79%);
+  margin: 20px;
+}
+
+.read {
+  margin: 20px;
+  background-color: hsl(5, 85%, 63%);
+  height: 50px;
+  width: 180px;
+  border: none;
+  font-weight: 600;
+}
+
+.new {
+  background-color: hsl(240, 100%, 5%);
+}
+
+.n {
+  color: hsl(35, 77%, 62%);
+}
